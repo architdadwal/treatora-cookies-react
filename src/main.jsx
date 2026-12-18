@@ -4,7 +4,7 @@ import { ShoppingBag, ArrowUpRight, Plus, Minus, X, Heart, Instagram, MessageCir
 import './style.css';
 
 // Replace this with the Treatora order number in international format, without + or spaces.
-const WHATSAPP_NUMBER = '910000000000';
+const WHATSAPP_NUMBER = '918309979789';
 const INSTAGRAM_URL = 'https://www.instagram.com/';
 
 const products = [
