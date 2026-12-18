@@ -5,7 +5,7 @@ import './style.css';
 
 // Replace this with the Treatora order number in international format, without + or spaces.
 const WHATSAPP_NUMBER = '918309979789';
-const INSTAGRAM_URL = 'https://www.instagram.com/';
+const INSTAGRAM_URL = 'https://www.instagram.com/treatoracookies/';
 
 const products = [
   { id:'chocolate', name:'Chocolate Callet', tag:'The gooey favourite', description:'Soft, gooey and loaded with melting chocolate.', image:'/images/chocolate-callet.webp', two:249, four:399, accent:'choco', note:'A little molten moment' },
